@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WDT</string>
+    <string name="app_full_name">Web Dev Tester</string>
+
+    <string name="nav_request">Request</string>
+    <string name="nav_history">History</string>
+    <string name="nav_ping">Ping</string>
+
+    <string name="hint_url">https://example.com/api</string>
+    <string name="hint_method">Method</string>
+    <string name="hint_body">Request body</string>
+    <string name="json_switch">Send as JSON</string>
+    <string name="send">Send</string>
+    <string name="sending">Sending…</string>
+    <string name="status_label">Status:</string>
+    <string name="error_url_required">URL is required</string>
+    <string name="saved_to_history">Saved to history</string>
+
+    <string name="empty_history">No requests yet. Send one from the Request tab.</string>
+    <string name="empty_ping">No targets yet. Add one to start monitoring.</string>
+    <string name="clear">Clear</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear_history_title">Clear history?</string>
+    <string name="clear_history_message">All saved requests will be removed. This cannot be undone.</string>
+    <string name="replay">Replay</string>
+    <string name="schedule">Schedule</string>
+    <string name="delete">Delete</string>
+    <string name="replay_done">Replay done: %1$s</string>
+
+    <string name="schedule_title">Schedule recurring request</string>
+    <string name="schedule_message">Repeat %1$s %2$s</string>
+    <string name="schedule_start">Start</string>
+    <string name="schedule_cancel">Stop</string>
+    <string name="schedule_cancelled">Schedule stopped</string>
+    <string name="scheduled_every">Scheduled every %1$d min</string>
+    <string name="error_min_interval">Minimum interval is 15 minutes (Android limit)</string>
+    <string name="hint_interval_minutes">Interval (minutes, min 15)</string>
+
+    <string name="add_ping_title">Add ping target</string>
+    <string name="add">Add</string>
+    <string name="error_invalid_target">Provide a URL and an interval ≥ 15 min</string>
+
+    <string name="ping_failed_title">Ping failed</string>
+    <string name="scheduled_ok_title">Scheduled request OK</string>
+    <string name="scheduled_fail_title">Scheduled request failed</string>
+
+    <string name="channel_ping_name">Ping alerts</string>
+    <string name="channel_ping_desc">Notifications when a monitored URL becomes unreachable</string>
+    <string name="channel_request_name">Scheduled requests</string>
+    <string name="channel_request_desc">Results of repeating requests</string>
+
+    <!-- Task 1 fix -->
+    <string name="empty_response">Empty response</string>
+
+    <!-- SSH feature -->
+    <string name="nav_ssh">SSH</string>
+    <string name="ssh_list_empty">No SSH targets yet.\nTap ＋ to add one.</string>
+    <string name="ssh_add_title">New SSH Connection</string>
+    <string name="ssh_edit_title">Edit SSH Connection</string>
+    <string name="hint_ssh_name">Label (e.g. Production server)</string>
+    <string name="hint_ssh_host">Host / IP address</string>
+    <string name="hint_ssh_port">Port (default 22)</string>
+    <string name="hint_ssh_user">Username</string>
+    <string name="hint_ssh_password">Password</string>
+    <string name="ssh_connect">Connect</string>
+    <string name="ssh_delete">Delete</string>
+    <string name="ssh_connecting">Connecting…</string>
+    <string name="ssh_connected">Connected</string>
+    <string name="ssh_disconnected">Disconnected</string>
+    <string name="ssh_error_fields">Please fill in all required fields</string>
+    <string name="ssh_error_port">Port must be a number between 1 and 65535</string>
+    <string name="terminal_hint">Type a command…</string>
+    <string name="terminal_enter">Enter</string>
+    <string name="terminal_title">SSH Terminal</string>
+</resources>

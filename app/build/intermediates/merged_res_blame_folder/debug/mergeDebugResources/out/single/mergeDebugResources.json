@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_fragment_request.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/fragment_request.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_dialog_schedule.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/dialog_schedule.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_item_history.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_fragment_history.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_fragment_ping.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/fragment_ping.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_activity_terminal.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/activity_terminal.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/xml_data_extraction_rules.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_activity_main.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_fragment_ssh.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/fragment_ssh.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_dialog_add_ping.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/dialog_add_ping.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/xml_backup_rules.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_item_ssh.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/item_ssh.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_dialog_add_ssh.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/dialog_add_ssh.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/menu_bottom_nav.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/menu/bottom_nav.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/layout_item_ping.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/item_ping.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-debug-45:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]

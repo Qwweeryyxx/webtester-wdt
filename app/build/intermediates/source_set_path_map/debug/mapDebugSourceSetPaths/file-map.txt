@@ -1,0 +1,48 @@
+com.AkiQwer.postgetmen.app-coordinatorlayout-1.1.0-0 /home/dinislam/.gradle/caches/transforms-4/0b14c7fb5c8bfc1e877ba9f16017ff66/transformed/coordinatorlayout-1.1.0/res
+com.AkiQwer.postgetmen.app-room-runtime-2.6.1-1 /home/dinislam/.gradle/caches/transforms-4/0f76bc910b815fe6760c40c44b8fb232/transformed/room-runtime-2.6.1/res
+com.AkiQwer.postgetmen.app-lifecycle-runtime-ktx-2.7.0-2 /home/dinislam/.gradle/caches/transforms-4/145b274aee60c44b8f2d3e67e1c594a7/transformed/lifecycle-runtime-ktx-2.7.0/res
+com.AkiQwer.postgetmen.app-lifecycle-viewmodel-ktx-2.7.0-3 /home/dinislam/.gradle/caches/transforms-4/19acd3080ebbde115b91d975261097ca/transformed/lifecycle-viewmodel-ktx-2.7.0/res
+com.AkiQwer.postgetmen.app-lifecycle-viewmodel-savedstate-2.7.0-4 /home/dinislam/.gradle/caches/transforms-4/28dcaf831a332b5f1800f62f109984d2/transformed/lifecycle-viewmodel-savedstate-2.7.0/res
+com.AkiQwer.postgetmen.app-viewpager2-1.0.0-5 /home/dinislam/.gradle/caches/transforms-4/2a7a7228d9232ce586fd7c90cb71b8a3/transformed/viewpager2-1.0.0/res
+com.AkiQwer.postgetmen.app-profileinstaller-1.3.1-6 /home/dinislam/.gradle/caches/transforms-4/37d9762f57eccc122ce85657ae57cc14/transformed/profileinstaller-1.3.1/res
+com.AkiQwer.postgetmen.app-savedstate-1.2.1-7 /home/dinislam/.gradle/caches/transforms-4/3d271e81dad6b3b2690a8d52d58e8afb/transformed/savedstate-1.2.1/res
+com.AkiQwer.postgetmen.app-work-runtime-ktx-2.8.1-8 /home/dinislam/.gradle/caches/transforms-4/4b83b8f6dad4f6f47dc0cd2ad5cd82a0/transformed/work-runtime-ktx-2.8.1/res
+com.AkiQwer.postgetmen.app-lifecycle-viewmodel-2.7.0-9 /home/dinislam/.gradle/caches/transforms-4/4ff80882d6bb1164f7366351b7195989/transformed/lifecycle-viewmodel-2.7.0/res
+com.AkiQwer.postgetmen.app-cardview-1.0.0-10 /home/dinislam/.gradle/caches/transforms-4/5143cd650790cbba999afe5dd17e4717/transformed/cardview-1.0.0/res
+com.AkiQwer.postgetmen.app-startup-runtime-1.1.1-11 /home/dinislam/.gradle/caches/transforms-4/592e62c12063a1e4c0d5b724f18e7a60/transformed/startup-runtime-1.1.1/res
+com.AkiQwer.postgetmen.app-core-ktx-1.13.1-12 /home/dinislam/.gradle/caches/transforms-4/5bd44955239d5558f77df2008da358b6/transformed/core-ktx-1.13.1/res
+com.AkiQwer.postgetmen.app-fragment-ktx-1.6.2-13 /home/dinislam/.gradle/caches/transforms-4/675621d0019c5a464c799df30f7fcc5f/transformed/fragment-ktx-1.6.2/res
+com.AkiQwer.postgetmen.app-activity-ktx-1.8.0-14 /home/dinislam/.gradle/caches/transforms-4/6c515e7b58e161c57766ab59a6b03de7/transformed/activity-ktx-1.8.0/res
+com.AkiQwer.postgetmen.app-lifecycle-process-2.7.0-15 /home/dinislam/.gradle/caches/transforms-4/75a08341ab0051af79b8a256f5cc92bf/transformed/lifecycle-process-2.7.0/res
+com.AkiQwer.postgetmen.app-material-1.12.0-16 /home/dinislam/.gradle/caches/transforms-4/771730f21b6656d584a927e09a24f2bb/transformed/material-1.12.0/res
+com.AkiQwer.postgetmen.app-recyclerview-1.1.0-17 /home/dinislam/.gradle/caches/transforms-4/7956a1da9df2bf95d9e39259367854a7/transformed/recyclerview-1.1.0/res
+com.AkiQwer.postgetmen.app-savedstate-ktx-1.2.1-18 /home/dinislam/.gradle/caches/transforms-4/7cb79a206c403915a195d585f7f38cdf/transformed/savedstate-ktx-1.2.1/res
+com.AkiQwer.postgetmen.app-emoji2-1.3.0-19 /home/dinislam/.gradle/caches/transforms-4/7e177b04b06fdd3d197c526f96f03e63/transformed/emoji2-1.3.0/res
+com.AkiQwer.postgetmen.app-lifecycle-service-2.7.0-20 /home/dinislam/.gradle/caches/transforms-4/806e9becf312971da9e75490968d15fe/transformed/lifecycle-service-2.7.0/res
+com.AkiQwer.postgetmen.app-lifecycle-runtime-2.7.0-21 /home/dinislam/.gradle/caches/transforms-4/817c6c9eab6e5629c6d9be95bb45ba77/transformed/lifecycle-runtime-2.7.0/res
+com.AkiQwer.postgetmen.app-room-ktx-2.6.1-22 /home/dinislam/.gradle/caches/transforms-4/8f0d6fd6d7742b28a6c0e06333f28b4c/transformed/room-ktx-2.6.1/res
+com.AkiQwer.postgetmen.app-activity-1.8.0-23 /home/dinislam/.gradle/caches/transforms-4/95b09ce22c523ae42175cf300f04b4ee/transformed/activity-1.8.0/res
+com.AkiQwer.postgetmen.app-sqlite-2.4.0-24 /home/dinislam/.gradle/caches/transforms-4/987271efb7044858ae98c9db834644fd/transformed/sqlite-2.4.0/res
+com.AkiQwer.postgetmen.app-lifecycle-livedata-2.7.0-25 /home/dinislam/.gradle/caches/transforms-4/98d9fc27cbeb351810d66efa5de62be8/transformed/lifecycle-livedata-2.7.0/res
+com.AkiQwer.postgetmen.app-annotation-experimental-1.4.0-26 /home/dinislam/.gradle/caches/transforms-4/9a85e2ec2c196e171994c143263d9945/transformed/annotation-experimental-1.4.0/res
+com.AkiQwer.postgetmen.app-emoji2-views-helper-1.3.0-27 /home/dinislam/.gradle/caches/transforms-4/9b34c2fc01fd1ae47568e9494ae15556/transformed/emoji2-views-helper-1.3.0/res
+com.AkiQwer.postgetmen.app-appcompat-1.7.0-28 /home/dinislam/.gradle/caches/transforms-4/9d8d7328f394e4d3b90519c8eef9e0b2/transformed/appcompat-1.7.0/res
+com.AkiQwer.postgetmen.app-work-runtime-2.8.1-29 /home/dinislam/.gradle/caches/transforms-4/9dddb9f36e1a52f61650e8472cc02478/transformed/work-runtime-2.8.1/res
+com.AkiQwer.postgetmen.app-constraintlayout-2.1.4-30 /home/dinislam/.gradle/caches/transforms-4/a9800d5e73d10012d7d3302267b5caeb/transformed/constraintlayout-2.1.4/res
+com.AkiQwer.postgetmen.app-drawerlayout-1.1.1-31 /home/dinislam/.gradle/caches/transforms-4/bcfedf332f06eb0695347cab86907bc4/transformed/drawerlayout-1.1.1/res
+com.AkiQwer.postgetmen.app-swiperefreshlayout-1.1.0-32 /home/dinislam/.gradle/caches/transforms-4/bd6bacea25713b12183375e7f5636c71/transformed/swiperefreshlayout-1.1.0/res
+com.AkiQwer.postgetmen.app-core-1.13.1-33 /home/dinislam/.gradle/caches/transforms-4/c32881a30d5dc56fad7f332d741ca534/transformed/core-1.13.1/res
+com.AkiQwer.postgetmen.app-lifecycle-livedata-core-ktx-2.7.0-34 /home/dinislam/.gradle/caches/transforms-4/cc1a73a3dd06ff7757ac8afa8cbbc143/transformed/lifecycle-livedata-core-ktx-2.7.0/res
+com.AkiQwer.postgetmen.app-core-runtime-2.2.0-35 /home/dinislam/.gradle/caches/transforms-4/d21e1a5e75cc395ef2790b73dbf63bb5/transformed/core-runtime-2.2.0/res
+com.AkiQwer.postgetmen.app-transition-1.5.0-36 /home/dinislam/.gradle/caches/transforms-4/d944565e0175557f6b30f533addc4a44/transformed/transition-1.5.0/res
+com.AkiQwer.postgetmen.app-lifecycle-livedata-core-2.7.0-37 /home/dinislam/.gradle/caches/transforms-4/e17181d243c09ebcff5c7e6e78c03c6e/transformed/lifecycle-livedata-core-2.7.0/res
+com.AkiQwer.postgetmen.app-appcompat-resources-1.7.0-38 /home/dinislam/.gradle/caches/transforms-4/eb240d7c8c9c4af6fdaaf3706a36ea61/transformed/appcompat-resources-1.7.0/res
+com.AkiQwer.postgetmen.app-sqlite-framework-2.4.0-39 /home/dinislam/.gradle/caches/transforms-4/ee0358eab8c326ed332b6907a3c4d84b/transformed/sqlite-framework-2.4.0/res
+com.AkiQwer.postgetmen.app-fragment-1.6.2-40 /home/dinislam/.gradle/caches/transforms-4/f0168f34c6e4561ef2f0cb3d273109ff/transformed/fragment-1.6.2/res
+com.AkiQwer.postgetmen.app-pngs-41 /home/dinislam/Desktop/samsung /project/webtester-wdt-fixed/webtester-final/app/build/generated/res/pngs/debug
+com.AkiQwer.postgetmen.app-resValues-42 /home/dinislam/Desktop/samsung /project/webtester-wdt-fixed/webtester-final/app/build/generated/res/resValues/debug
+com.AkiQwer.postgetmen.app-packageDebugResources-43 /home/dinislam/Desktop/samsung /project/webtester-wdt-fixed/webtester-final/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.AkiQwer.postgetmen.app-packageDebugResources-44 /home/dinislam/Desktop/samsung /project/webtester-wdt-fixed/webtester-final/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.AkiQwer.postgetmen.app-debug-45 /home/dinislam/Desktop/samsung /project/webtester-wdt-fixed/webtester-final/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.AkiQwer.postgetmen.app-debug-46 /home/dinislam/Desktop/samsung /project/webtester-wdt-fixed/webtester-final/app/src/debug/res
+com.AkiQwer.postgetmen.app-main-47 /home/dinislam/Desktop/samsung /project/webtester-wdt-fixed/webtester-final/app/src/main/res

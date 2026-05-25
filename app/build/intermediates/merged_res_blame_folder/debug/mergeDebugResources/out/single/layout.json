@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/fragment_history.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/item_history.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/item_ping.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/item_ping.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/dialog_schedule.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/dialog_schedule.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/fragment_request.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/fragment_request.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/activity_main.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/fragment_ping.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/fragment_ping.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/dialog_add_ssh.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/dialog_add_ssh.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/item_ssh.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/item_ssh.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/activity_terminal.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/activity_terminal.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/fragment_ssh.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/fragment_ssh.xml"
+    },
+    {
+        "merged": "com.AkiQwer.postgetmen.app-mergeDebugResources-44:/layout/dialog_add_ping.xml",
+        "source": "com.AkiQwer.postgetmen.app-main-47:/layout/dialog_add_ping.xml"
+    }
+]
